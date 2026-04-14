@@ -1,0 +1,22 @@
+2026-04-14 09:10:02 INFO User login successful for user=alice ip=192.168.1.10
+2026-04-14 09:12:11 WARNING Failed login attempt for user=admin ip=45.33.21.9
+2026-04-14 09:12:18 WARNING Failed login attempt for user=admin ip=45.33.21.9
+2026-04-14 09:12:24 WARNING Failed login attempt for user=admin ip=45.33.21.9
+2026-04-14 09:13:01 ALERT Possible brute force detected for user=admin ip=45.33.21.9
+2026-04-14 09:14:45 CRITICAL Privilege escalation attempt detected for user=bob ip=172.16.5.20
+2026-04-14 09:16:10 ALERT Malware signature detected in file=/tmp/payload.exe user=carol ip=10.0.0.15
+2026-04-14 09:18:22 WARNING Suspicious PowerShell command executed by user=dave ip=10.10.1.7
+2026-04-14 09:20:09 INFO File accessed user=alice file=/home/alice/report.pdf ip=192.168.1.10
+2026-04-14 09:22:55 CRITICAL Ransomware keyword detected in process=encryptor.exe user=eve ip=88.23.4.5
+2026-04-14 15:28:47 ALERT Possible brute force detected for user=admin ip=45.33.21.9
+2026-04-14 15:28:50 CRITICAL Privilege escalation attempt detected for user=bob ip=172.16.5.20
+2026-04-14 15:28:53 CRITICAL Ransomware keyword detected in process=encryptor.exe user=eve ip=88.23.4.5
+2026-04-14 16:06:31 INFO File accessed user=alice file=/home/alice/report.pdf ip=192.168.1.10
+2026-04-14 16:06:34 ALERT Possible brute force detected for user=admin ip=45.33.21.9
+2026-04-14 16:06:37 WARNING Suspicious PowerShell command executed by user=dave ip=10.10.1.7
+2026-04-14 16:06:40 CRITICAL Ransomware keyword detected in process=encryptor.exe user=eve ip=88.23.4.5
+2026-04-14 16:06:43 ALERT Possible brute force detected for user=root ip=91.22.11.9
+2026-04-14 16:06:46 WARNING Failed login attempt for user=root ip=91.22.11.9
+2026-04-14 16:06:49 INFO User login successful for user=alice ip=192.168.1.10
+2026-04-14 16:06:52 WARNING Failed login attempt for user=admin ip=45.33.21.9
+2026-04-14 16:06:55 WARNING Failed login attempt for user=root ip=91.22.11.9
